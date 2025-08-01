@@ -1,0 +1,140 @@
+[
+  {
+    "id": "al1",
+    "title": "÷ (Divide)",
+    "artist_id": "a1",
+    "artist_name": "Ed Sheeran",
+    "cover_url": "assets/images/album_placeholder.jpg",
+    "release_date": "2017-03-03",
+    "songs": [
+      {
+        "id": "s1",
+        "title": "Shape of You",
+        "artist_id": "a1",
+        "artist_name": "Ed Sheeran",
+        "album_id": "al1",
+        "album_name": "÷ (Divide)",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "song_url": "assets/data/audio/shape_of_you.mp3",
+        "duration_seconds": 235,
+        "is_favorite": true
+      },
+      {
+        "id": "s9",
+        "title": "Castle on the Hill",
+        "artist_id": "a1",
+        "artist_name": "Ed Sheeran",
+        "album_id": "al1",
+        "album_name": "÷ (Divide)",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "song_url": "assets/data/audio/castle_on_the_hill.mp3",
+        "duration_seconds": 261,
+        "is_favorite": false
+      },
+      {
+        "id": "s10",
+        "title": "Galway Girl",
+        "artist_id": "a1",
+        "artist_name": "Ed Sheeran",
+        "album_id": "al1",
+        "album_name": "÷ (Divide)",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "song_url": "assets/data/audio/galway_girl.mp3",
+        "duration_seconds": 170,
+        "is_favorite": false
+      }
+    ]
+  },
+  {
+    "id": "al2",
+    "title": "After Hours",
+    "artist_id": "a2",
+    "artist_name": "The Weeknd",
+    "cover_url": "assets/images/album_placeholder.jpg",
+    "release_date": "2020-03-20",
+    "songs": [
+      {
+        "id": "s2",
+        "title": "Blinding Lights",
+        "artist_id": "a2",
+        "artist_name": "The Weeknd",
+        "album_id": "al2",
+        "album_name": "After Hours",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "song_url": "assets/data/audio/blinding_lights.mp3",
+        "duration_seconds": 200,
+        "is_favorite": false
+      },
+      {
+        "id": "s11",
+        "title": "Heartless",
+        "artist_id": "a2",
+        "artist_name": "The Weeknd",
+        "album_id": "al2",
+        "album_name": "After Hours",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "song_url": "assets/data/audio/heartless.mp3",
+        "duration_seconds": 198,
+        "is_favorite": false
+      },
+      {
+        "id": "s12",
+        "title": "Save Your Tears",
+        "artist_id": "a2",
+        "artist_name": "The Weeknd",
+        "album_id": "al2",
+        "album_name": "After Hours",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "song_url": "assets/data/audio/save_your_tears.mp3",
+        "duration_seconds": 215,
+        "is_favorite": true
+      }
+    ]
+  },
+  {
+    "id": "al6",
+    "title": "Future Nostalgia",
+    "artist_id": "a6",
+    "artist_name": "Dua Lipa",
+    "cover_url": "assets/images/album_placeholder.jpg",
+    "release_date": "2020-03-27",
+    "songs": [
+      {
+        "id": "s6",
+        "title": "Don't Start Now",
+        "artist_id": "a6",
+        "artist_name": "Dua Lipa",
+        "album_id": "al6",
+        "album_name": "Future Nostalgia",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "song_url": "assets/data/audio/dont_start_now.mp3",
+        "duration_seconds": 183,
+        "is_favorite": false
+      },
+      {
+        "id": "s7",
+        "title": "Levitating",
+        "artist_id": "a6",
+        "artist_name": "Dua Lipa",
+        "album_id": "al6",
+        "album_name": "Future Nostalgia",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "song_url": "assets/data/audio/levitating.mp3",
+        "duration_seconds": 203,
+        "is_favorite": true
+      },
+      {
+        "id": "s13",
+        "title": "Physical",
+        "artist_id": "a6",
+        "artist_name": "Dua Lipa",
+        "album_id": "al6",
+        "album_name": "Future Nostalgia",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "song_url": "assets/data/audio/physical.mp3",
+        "duration_seconds": 193,
+        "is_favorite": false
+      }
+    ]
+  }
+]

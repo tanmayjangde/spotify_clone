@@ -1,0 +1,128 @@
+[
+  {
+    "id": "p1",
+    "name": "Today's Top Hits",
+    "description": "The most popular songs right now",
+    "cover_url": "assets/images/playlist_placeholder.jpg",
+    "created_by": "Spotify",
+    "is_user_playlist": false,
+    "songs": [
+      {
+        "id": "s1",
+        "title": "Shape of You",
+        "artist_id": "a1",
+        "artist_name": "Ed Sheeran",
+        "album_id": "al1",
+        "album_name": "÷ (Divide)",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "song_url": "assets/data/audio/shape_of_you.mp3",
+        "duration_seconds": 235,
+        "is_favorite": true
+      },
+      {
+        "id": "s2",
+        "title": "Blinding Lights",
+        "artist_id": "a2",
+        "artist_name": "The Weeknd",
+        "album_id": "al2",
+        "album_name": "After Hours",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "song_url": "assets/data/audio/blinding_lights.mp3",
+        "duration_seconds": 200,
+        "is_favorite": false
+      },
+      {
+        "id": "s7",
+        "title": "Levitating",
+        "artist_id": "a6",
+        "artist_name": "Dua Lipa",
+        "album_id": "al6",
+        "album_name": "Future Nostalgia",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "song_url": "assets/data/audio/levitating.mp3",
+        "duration_seconds": 203,
+        "is_favorite": true
+      }
+    ]
+  },
+  {
+    "id": "p2",
+    "name": "Chill Vibes",
+    "description": "Relaxing songs to help you unwind",
+    "cover_url": "assets/images/playlist_placeholder.jpg",
+    "created_by": "Spotify",
+    "is_user_playlist": false,
+    "songs": [
+      {
+        "id": "s8",
+        "title": "Circles",
+        "artist_id": "a7",
+        "artist_name": "Post Malone",
+        "album_id": "al7",
+        "album_name": "Hollywood's Bleeding",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "song_url": "assets/data/audio/circles.mp3",
+        "duration_seconds": 215,
+        "is_favorite": false
+      },
+      {
+        "id": "s12",
+        "title": "Save Your Tears",
+        "artist_id": "a2",
+        "artist_name": "The Weeknd",
+        "album_id": "al2",
+        "album_name": "After Hours",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "song_url": "assets/data/audio/save_your_tears.mp3",
+        "duration_seconds": 215,
+        "is_favorite": true
+      }
+    ]
+  },
+  {
+    "id": "p3",
+    "name": "My Favorites",
+    "description": "Your favorite songs",
+    "cover_url": "assets/images/playlist_placeholder.jpg",
+    "created_by": "You",
+    "is_user_playlist": true,
+    "songs": [
+      {
+        "id": "s1",
+        "title": "Shape of You",
+        "artist_id": "a1",
+        "artist_name": "Ed Sheeran",
+        "album_id": "al1",
+        "album_name": "÷ (Divide)",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "song_url": "assets/data/audio/shape_of_you.mp3",
+        "duration_seconds": 235,
+        "is_favorite": true
+      },
+      {
+        "id": "s3",
+        "title": "Bad Guy",
+        "artist_id": "a3",
+        "artist_name": "Billie Eilish",
+        "album_id": "al3",
+        "album_name": "When We All Fall Asleep, Where Do We Go?",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "song_url": "assets/data/audio/bad_guy.mp3",
+        "duration_seconds": 194,
+        "is_favorite": true
+      },
+      {
+        "id": "s7",
+        "title": "Levitating",
+        "artist_id": "a6",
+        "artist_name": "Dua Lipa",
+        "album_id": "al6",
+        "album_name": "Future Nostalgia",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "song_url": "assets/data/audio/levitating.mp3",
+        "duration_seconds": 203,
+        "is_favorite": true
+      }
+    ]
+  }
+]

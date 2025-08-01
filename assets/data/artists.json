@@ -1,0 +1,70 @@
+[
+  {
+    "id": "a1",
+    "name": "Ed Sheeran",
+    "image_url": "assets/images/artist_placeholder.jpg",
+    "bio": "Edward Christopher Sheeran MBE is an English singer-songwriter. Born in Halifax, West Yorkshire and raised in Framlingham, Suffolk, he began writing songs around the age of eleven.",
+    "is_followed": true,
+    "albums": [
+      {
+        "id": "al1",
+        "title": "÷ (Divide)",
+        "artist_id": "a1",
+        "artist_name": "Ed Sheeran",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "release_date": "2017-03-03"
+      }
+    ]
+  },
+  {
+    "id": "a2",
+    "name": "The Weeknd",
+    "image_url": "assets/images/artist_placeholder.jpg",
+    "bio": "Abel Makkonen Tesfaye, known professionally as the Weeknd, is a Canadian singer, songwriter, and record producer. Known for his sonic versatility and dark lyricism, his music explores escapism, romance, and melancholia, and is often inspired by personal experiences.",
+    "is_followed": false,
+    "albums": [
+      {
+        "id": "al2",
+        "title": "After Hours",
+        "artist_id": "a2",
+        "artist_name": "The Weeknd",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "release_date": "2020-03-20"
+      }
+    ]
+  },
+  {
+    "id": "a3",
+    "name": "Billie Eilish",
+    "image_url": "assets/images/artist_placeholder.jpg",
+    "bio": "Billie Eilish Pirate Baird O'Connell is an American singer and songwriter. She first gained public attention in 2015 with her debut single 'Ocean Eyes', which was subsequently released by Darkroom, an imprint of Interscope Records.",
+    "is_followed": true,
+    "albums": [
+      {
+        "id": "al3",
+        "title": "When We All Fall Asleep, Where Do We Go?",
+        "artist_id": "a3",
+        "artist_name": "Billie Eilish",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "release_date": "2019-03-29"
+      }
+    ]
+  },
+  {
+    "id": "a6",
+    "name": "Dua Lipa",
+    "image_url": "assets/images/artist_placeholder.jpg",
+    "bio": "Dua Lipa is an English singer and songwriter. After working as a model, she signed with Warner Bros. Records in 2014 and released her self-titled debut album in 2017.",
+    "is_followed": true,
+    "albums": [
+      {
+        "id": "al6",
+        "title": "Future Nostalgia",
+        "artist_id": "a6",
+        "artist_name": "Dua Lipa",
+        "cover_url": "assets/images/album_placeholder.jpg",
+        "release_date": "2020-03-27"
+      }
+    ]
+  }
+]
