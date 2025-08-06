@@ -4,7 +4,7 @@
     "title": "÷ (Divide)",
     "artist_id": "a1",
     "artist_name": "Ed Sheeran",
-    "cover_url": "assets/images/album_placeholder.jpg",
+    "cover_url": "assets/song_images/shape_of_you.jpeg",
     "release_date": "2017-03-03",
     "songs": [
       {
@@ -14,7 +14,7 @@
         "artist_name": "Ed Sheeran",
         "album_id": "al1",
         "album_name": "÷ (Divide)",
-        "cover_url": "assets/images/album_placeholder.jpg",
+        "cover_url": "assets/song_images/shape_of_you.jpeg",
         "song_url": "assets/data/audio/shape_of_you.mp3",
         "duration_seconds": 235,
         "is_favorite": true
@@ -26,7 +26,7 @@
         "artist_name": "Ed Sheeran",
         "album_id": "al1",
         "album_name": "÷ (Divide)",
-        "cover_url": "assets/images/album_placeholder.jpg",
+        "cover_url": "assets/song_images/castle_on_the_hill.jpeg",
         "song_url": "assets/data/audio/castle_on_the_hill.mp3",
         "duration_seconds": 261,
         "is_favorite": false
@@ -38,7 +38,7 @@
         "artist_name": "Ed Sheeran",
         "album_id": "al1",
         "album_name": "÷ (Divide)",
-        "cover_url": "assets/images/album_placeholder.jpg",
+        "cover_url": "assets/song_images/galway_girl.jpeg",
         "song_url": "assets/data/audio/galway_girl.mp3",
         "duration_seconds": 170,
         "is_favorite": false
@@ -50,7 +50,7 @@
     "title": "After Hours",
     "artist_id": "a2",
     "artist_name": "The Weeknd",
-    "cover_url": "assets/images/album_placeholder.jpg",
+    "cover_url": "assets/song_images/blinding_lights.jpeg",
     "release_date": "2020-03-20",
     "songs": [
       {
@@ -60,7 +60,7 @@
         "artist_name": "The Weeknd",
         "album_id": "al2",
         "album_name": "After Hours",
-        "cover_url": "assets/images/album_placeholder.jpg",
+        "cover_url": "assets/song_images/blinding_lights.jpeg",
         "song_url": "assets/data/audio/blinding_lights.mp3",
         "duration_seconds": 200,
         "is_favorite": false
@@ -72,7 +72,7 @@
         "artist_name": "The Weeknd",
         "album_id": "al2",
         "album_name": "After Hours",
-        "cover_url": "assets/images/album_placeholder.jpg",
+        "cover_url": "assets/song_images/heartless.jpeg",
         "song_url": "assets/data/audio/heartless.mp3",
         "duration_seconds": 198,
         "is_favorite": false
@@ -84,7 +84,7 @@
         "artist_name": "The Weeknd",
         "album_id": "al2",
         "album_name": "After Hours",
-        "cover_url": "assets/images/album_placeholder.jpg",
+        "cover_url": "assets/song_images/save_your_tears.jpeg",
         "song_url": "assets/data/audio/save_your_tears.mp3",
         "duration_seconds": 215,
         "is_favorite": true
@@ -96,7 +96,7 @@
     "title": "Future Nostalgia",
     "artist_id": "a6",
     "artist_name": "Dua Lipa",
-    "cover_url": "assets/images/album_placeholder.jpg",
+    "cover_url": "assets/song_images/dont_start_now.jpeg",
     "release_date": "2020-03-27",
     "songs": [
       {
@@ -106,7 +106,7 @@
         "artist_name": "Dua Lipa",
         "album_id": "al6",
         "album_name": "Future Nostalgia",
-        "cover_url": "assets/images/album_placeholder.jpg",
+        "cover_url": "assets/song_images/dont_start_now.jpeg",
         "song_url": "assets/data/audio/dont_start_now.mp3",
         "duration_seconds": 183,
         "is_favorite": false
@@ -118,7 +118,7 @@
         "artist_name": "Dua Lipa",
         "album_id": "al6",
         "album_name": "Future Nostalgia",
-        "cover_url": "assets/images/album_placeholder.jpg",
+        "cover_url": "assets/song_images/levitating.jpeg",
         "song_url": "assets/data/audio/levitating.mp3",
         "duration_seconds": 203,
         "is_favorite": true
@@ -130,7 +130,7 @@
         "artist_name": "Dua Lipa",
         "album_id": "al6",
         "album_name": "Future Nostalgia",
-        "cover_url": "assets/images/album_placeholder.jpg",
+        "cover_url": "assets/song_images/physical.jpeg",
         "song_url": "assets/data/audio/physical.mp3",
         "duration_seconds": 193,
         "is_favorite": false

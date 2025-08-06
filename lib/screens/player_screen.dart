@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'dart:async';
-import 'package:just_audio/just_audio.dart' as audio;
 import 'package:provider/provider.dart';
 import '../models/models.dart';
 import '../utils/theme.dart';
@@ -299,7 +298,7 @@ class _PlayerScreenState extends State<PlayerScreen>
         child: ClipRRect(
           borderRadius: BorderRadius.circular(8),
           child: Image.asset(
-            widget.song.coverUrl,
+            _currentSong.coverUrl,
             width: 300,
             height: 300,
             fit: BoxFit.cover,

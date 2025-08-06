@@ -240,13 +240,22 @@ class _HomeScreenState extends State<HomeScreen> {
                 topLeft: Radius.circular(8),
                 bottomLeft: Radius.circular(8),
               ),
-              child: Container(
+              child: Image.asset(
+                featuredSong.coverUrl,
                 width: 200,
                 height: 200,
-                color: Colors.purple[800],
-                child: const Center(
-                  child: Icon(Icons.album, size: 80, color: Colors.white),
-                ),
+                fit: BoxFit.cover,
+                errorBuilder: (context, error, stackTrace) {
+                  // Fallback if image fails to load
+                  return Container(
+                    width: 200,
+                    height: 200,
+                    color: Colors.purple[800],
+                    child: const Center(
+                      child: Icon(Icons.album, size: 80, color: Colors.white),
+                    ),
+                  );
+                },
               ),
             ),
             Expanded(
@@ -339,13 +348,26 @@ class _HomeScreenState extends State<HomeScreen> {
         children: [
           ClipRRect(
             borderRadius: BorderRadius.circular(8),
-            child: Container(
+            child: Image.asset(
+              playlist.coverUrl,
               width: 140,
               height: 120,
-              color: Colors.green[800],
-              child: const Center(
-                child: Icon(Icons.playlist_play, size: 60, color: Colors.white),
-              ),
+              fit: BoxFit.cover,
+              errorBuilder: (context, error, stackTrace) {
+                // Fallback if image fails to load
+                return Container(
+                  width: 140,
+                  height: 120,
+                  color: Colors.green[800],
+                  child: const Center(
+                    child: Icon(
+                      Icons.playlist_play,
+                      size: 60,
+                      color: Colors.white,
+                    ),
+                  ),
+                );
+              },
             ),
           ),
           const SizedBox(height: 8),
@@ -384,17 +406,26 @@ class _HomeScreenState extends State<HomeScreen> {
               children: [
                 ClipRRect(
                   borderRadius: BorderRadius.circular(8),
-                  child: Container(
+                  child: Image.asset(
+                    song.coverUrl,
                     width: 140,
                     height: 120,
-                    color: Colors.blue[800],
-                    child: const Center(
-                      child: Icon(
-                        Icons.music_note,
-                        size: 60,
-                        color: Colors.white,
-                      ),
-                    ),
+                    fit: BoxFit.cover,
+                    errorBuilder: (context, error, stackTrace) {
+                      // Fallback if image fails to load
+                      return Container(
+                        width: 140,
+                        height: 120,
+                        color: Colors.blue[800],
+                        child: const Center(
+                          child: Icon(
+                            Icons.music_note,
+                            size: 60,
+                            color: Colors.white,
+                          ),
+                        ),
+                      );
+                    },
                   ),
                 ),
                 Padding(
@@ -444,16 +475,25 @@ class _HomeScreenState extends State<HomeScreen> {
       child: Column(
         children: [
           ClipOval(
-            child: Container(
+            child: Image.asset(
+              artist.imageUrl,
               width: 100,
               height: 100,
-              decoration: BoxDecoration(
-                color: Colors.orange[800],
-                shape: BoxShape.circle,
-              ),
-              child: const Center(
-                child: Icon(Icons.person, size: 50, color: Colors.white),
-              ),
+              fit: BoxFit.cover,
+              errorBuilder: (context, error, stackTrace) {
+                // Fallback if image fails to load
+                return Container(
+                  width: 100,
+                  height: 100,
+                  decoration: BoxDecoration(
+                    color: Colors.orange[800],
+                    shape: BoxShape.circle,
+                  ),
+                  child: const Center(
+                    child: Icon(Icons.person, size: 50, color: Colors.white),
+                  ),
+                );
+              },
             ),
           ),
           const SizedBox(height: 8),
@@ -478,13 +518,22 @@ class _HomeScreenState extends State<HomeScreen> {
         children: [
           ClipRRect(
             borderRadius: BorderRadius.circular(8),
-            child: Container(
+            child: Image.asset(
+              album.coverUrl,
               width: 140,
               height: 120,
-              color: Colors.red[800],
-              child: const Center(
-                child: Icon(Icons.album, size: 60, color: Colors.white),
-              ),
+              fit: BoxFit.cover,
+              errorBuilder: (context, error, stackTrace) {
+                // Fallback if image fails to load
+                return Container(
+                  width: 140,
+                  height: 120,
+                  color: Colors.red[800],
+                  child: const Center(
+                    child: Icon(Icons.album, size: 60, color: Colors.white),
+                  ),
+                );
+              },
             ),
           ),
           const SizedBox(height: 8),

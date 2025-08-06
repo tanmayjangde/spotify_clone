@@ -6,7 +6,7 @@
     "artist_name": "Ed Sheeran",
     "album_id": "al1",
     "album_name": "÷ (Divide)",
-    "cover_url": "assets/images/album_placeholder.jpg",
+    "cover_url": "assets/song_images/shape_of_you.jpeg",
     "song_url": "assets/data/audio/shape_of_you.mp3",
     "duration_seconds": 235,
     "is_favorite": true
@@ -18,7 +18,7 @@
     "artist_name": "The Weeknd",
     "album_id": "al2",
     "album_name": "After Hours",
-    "cover_url": "assets/images/album_placeholder.jpg",
+    "cover_url": "assets/song_images/blinding_lights.jpeg",
     "song_url": "assets/data/audio/blinding_lights.mp3",
     "duration_seconds": 200,
     "is_favorite": false
@@ -30,7 +30,7 @@
     "artist_name": "Billie Eilish",
     "album_id": "al3",
     "album_name": "When We All Fall Asleep, Where Do We Go?",
-    "cover_url": "assets/images/album_placeholder.jpg",
+    "cover_url": "assets/song_images/bad_guy.jpeg",
     "song_url": "assets/data/audio/bad_guy.mp3",
     "duration_seconds": 194,
     "is_favorite": true
@@ -42,7 +42,7 @@
     "artist_name": "Mark Ronson ft. Bruno Mars",
     "album_id": "al4",
     "album_name": "Uptown Special",
-    "cover_url": "assets/images/album_placeholder.jpg",
+    "cover_url": "assets/song_images/uptown_funk.jpeg",
     "song_url": "assets/data/audio/uptown_funk.mp3",
     "duration_seconds": 270,
     "is_favorite": false
@@ -54,7 +54,7 @@
     "artist_name": "Harry Styles",
     "album_id": "al5",
     "album_name": "Fine Line",
-    "cover_url": "assets/images/album_placeholder.jpg",
+    "cover_url": "assets/song_images/watermelon_sugar.jpeg",
     "song_url": "assets/data/audio/watermelon_sugar.mp3",
     "duration_seconds": 174,
     "is_favorite": true
@@ -66,7 +66,7 @@
     "artist_name": "Dua Lipa",
     "album_id": "al6",
     "album_name": "Future Nostalgia",
-    "cover_url": "assets/images/album_placeholder.jpg",
+    "cover_url": "assets/song_images/dont_start_now.jpeg",
     "song_url": "assets/data/audio/dont_start_now.mp3",
     "duration_seconds": 183,
     "is_favorite": false
@@ -78,7 +78,7 @@
     "artist_name": "Dua Lipa",
     "album_id": "al6",
     "album_name": "Future Nostalgia",
-    "cover_url": "assets/images/album_placeholder.jpg",
+    "cover_url": "assets/song_images/levitating.jpeg",
     "song_url": "assets/data/audio/levitating.mp3",
     "duration_seconds": 203,
     "is_favorite": true
@@ -90,7 +90,7 @@
     "artist_name": "Post Malone",
     "album_id": "al7",
     "album_name": "Hollywood's Bleeding",
-    "cover_url": "assets/images/album_placeholder.jpg",
+    "cover_url": "assets/song_images/circles.jpeg",
     "song_url": "assets/data/audio/circles.mp3",
     "duration_seconds": 215,
     "is_favorite": false
